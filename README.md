@@ -6,7 +6,7 @@ Senior Digital Platforms Specialist at ESET North America, based in San Diego. I
 
 I work on ESET's Digital Team on North American website operations: front-end and CMS work across landing pages, campaigns, and product launches. Recent work includes the September 2026 ESC4AI site launch and another North American site launch in October 2026.
 
-Foundations in CS from Harvard's CS50 (2023–2024).
+Foundations in CS from Harvard's CS50 (2023–2024)
 
 ## What I'm building
 
