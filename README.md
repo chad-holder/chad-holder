@@ -28,6 +28,5 @@ Putting real projects on this GitHub, getting sharper at building with agents, a
 
 - [X](https://x.com/chadholder)
 - [LinkedIn](https://www.linkedin.com/in/chaddustinholder)
-- [Bluesky](https://bsky.app/profile/pixelpusher-1px.bsky.social)
 
 San Diego. Coffee, bots, and the occasional *Severance* rewatch.
